@@ -111,4 +111,4 @@ This method uses an **augmented matrix** $[M | I]$:
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Matrix_Inversion.cppm](../../../../90_Code/03_Matrices/Matrix_Inversion.cppm)
+*   **C++ Source Code:** [Matrix_Inversion.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/03_Matrices/Matrix_Inversion.cppm)

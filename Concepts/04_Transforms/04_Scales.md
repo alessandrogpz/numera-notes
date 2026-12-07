@@ -138,4 +138,4 @@ $$
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Scales.cppm](../../../../90_Code/04_Transforms/Scales.cppm)
+*   **C++ Source Code:** [Scales.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/04_Transforms/Scales.cppm)

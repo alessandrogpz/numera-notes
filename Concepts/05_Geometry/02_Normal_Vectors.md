@@ -95,4 +95,4 @@ For that, we need to **re-normalize** the normal vectors after the transformatio
 
 ## Code Implementation
 
-* **C++ Source Code:** [Normal_Vectors.cppm](../../../../90_Code/05_Geometry/Normal_Vectors.cppm)
+* **C++ Source Code:** [Normal_Vectors.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Normal_Vectors.cppm)

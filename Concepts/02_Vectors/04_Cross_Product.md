@@ -104,4 +104,4 @@ In graphics programming, game engines, and physics engines, representing the cro
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Cross_Product.cppm](../../../../90_Code/02_Vectors/Cross_Product.cppm)
+*   **C++ Source Code:** [Cross_Product.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/02_Vectors/Cross_Product.cppm)

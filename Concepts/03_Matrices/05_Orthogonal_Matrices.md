@@ -37,4 +37,4 @@ $$
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Orthogonal_Matrices.cppm](../../../../90_Code/03_Matrices/Orthogonal_Matrices.cppm)
+*   **C++ Source Code:** [Orthogonal_Matrices.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/03_Matrices/Orthogonal_Matrices.cppm)

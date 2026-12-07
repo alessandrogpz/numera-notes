@@ -105,4 +105,4 @@ so that the ray is pointing back toward the front face of the plane. The signs a
 
 ## Code Implementation
 
-* **C++ Source Code:** [Intersection_Line_and_Plane.cppm](../../../../90_Code/05_Geometry/Intersection_Line_and_Plane.cppm)
+* **C++ Source Code:** [Intersection_Line_and_Plane.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Intersection_Line_and_Plane.cppm)
