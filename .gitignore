@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+*.code-workspace
+.idea/
+
+# Obsidian
+# Note: Commit settings but ignore third-party code, caches, and local workspace state.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/plugins/
+.obsidian/appearance.json
+Daily_Practice.md
+
+# Claude Code
+# Note: assistant-specific config and instructions are local-only, never committed.
+.claude/
+CLAUDE.md
+CLAUDE.local.md

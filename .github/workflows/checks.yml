@@ -1,0 +1,27 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  notes:
+    name: Links and math
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # Relative links break silently whenever a file moves.
+      - name: Check links resolve
+        run: python3 scripts/check_links.py
+
+      # LaTeX that renders in Obsidian can still fail on GitHub, where an
+      # unsupported macro replaces the whole equation with an error box.
+      - name: Check math renders on GitHub
+        run: python3 scripts/check_math.py

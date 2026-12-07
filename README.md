@@ -1,5 +1,24 @@
 # Linear Algebra
 
+Theory notes and worked exercises for the linear algebra a renderer runs on — vectors,
+matrices, transforms, and the geometry predicates built from them. Every topic is a concept
+note with a question and solution pair beside it, derived by hand rather than looked up.
+
+It is an **Obsidian** vault that stays fully readable on **GitHub**, so every internal
+reference is a relative markdown link.
+
+| | |
+| :--- | :--- |
+| [linear-algebra-lib](https://github.com/alessandrogpz/linear-algebra-lib) | The C++23 implementations — one module per note here |
+| [computer-graphics-notes](https://github.com/alessandrogpz/computer-graphics-notes) | The wider knowledge base, and the conventions these notes follow |
+
+```bash
+python3 randomizer.py              # one question to practise
+python3 randomizer.py geometry     # one from a single topic
+```
+
+---
+
 ## 01_Systems_of_Equations
 
 Solving simultaneous equations, and what the solution set looks like geometrically.
@@ -57,7 +76,7 @@ Linear maps as objects — and the properties that decide whether a map can be u
 > [!NOTE]
 > `06_Projection_Matrices` is the *linear algebra* sense — projecting onto a subspace,
 > $\mathbf{P} = \hat{u}\hat{u}^T$. Perspective projection is a different operation entirely and
-> belongs to [02_Rendering](../../02_Rendering/00_Roadmap.md).
+> belongs to [02_Rendering](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/02_Rendering/00_Roadmap.md).
 
 ---
 
