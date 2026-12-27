@@ -1,8 +1,9 @@
-# Linear Algebra
+# Numera Notes
 
-Theory notes and worked exercises for the linear algebra a renderer runs on — vectors,
-matrices, transforms, and the geometry predicates built from them. Every topic is a concept
-note with a question and solution pair beside it, derived by hand rather than looked up.
+Theory notes and worked exercises for the mathematics behind scientific computing and computer
+graphics. Linear algebra comes first — vectors, matrices, transforms, and the geometry
+predicates built from them. Every topic is a concept note with a question and solution pair
+beside it, derived by hand rather than looked up.
 
 It is an **Obsidian** vault that stays fully readable on **GitHub**, so every internal
 reference is a relative markdown link.
