@@ -21,16 +21,13 @@ Both catch failures that are **invisible in Obsidian**.
 
 A link pointing at a folder browses fine on GitHub, so it looks correct there, but Obsidian
 resolves links against files only — clicking one offers to create a new note. `check_links.py`
-reports those separately from genuinely broken targets. See
-[Link Format](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/00_Documentation/explanation/LinkFormat.md).
+reports those separately from genuinely broken targets.
 
 Obsidian's math renderer is permissive; GitHub's is strict and fails loudly, replacing a whole
-equation with an error box. Local preview therefore proves nothing. See
-[Math Formatting](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/00_Documentation/references/MathFormatting.md).
+equation with an error box. Local preview therefore proves nothing.
 
 ---
 
 ## Related
 
-* [randomizer.py](../randomizer.py) — picks one random question to practise, documented in
-  [Randomizer](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/00_Documentation/references/Randomizer.md)
+* [randomizer.py](../randomizer.py) — picks one random question to practise

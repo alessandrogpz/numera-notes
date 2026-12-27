@@ -10,7 +10,6 @@ reference is a relative markdown link.
 | | |
 | :--- | :--- |
 | [numera](https://github.com/alessandrogpz/numera) | The C++23 implementations — one module per note here |
-| [computer-graphics-notes](https://github.com/alessandrogpz/computer-graphics-notes) | The wider knowledge base, and the conventions these notes follow |
 
 ```bash
 python3 randomizer.py              # one question to practise
@@ -76,7 +75,7 @@ Linear maps as objects — and the properties that decide whether a map can be u
 > [!NOTE]
 > `06_Projection_Matrices` is the *linear algebra* sense — projecting onto a subspace,
 > $\mathbf{P} = \hat{u}\hat{u}^T$. Perspective projection is a different operation entirely and
-> belongs to [02_Rendering](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/02_Rendering/00_Roadmap.md).
+> belongs to rendering, not here.
 
 ---
 

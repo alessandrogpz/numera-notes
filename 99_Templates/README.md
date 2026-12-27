@@ -11,8 +11,7 @@
 
 Copy both into the topic's `Questions/` and `Solutions/` folders, or insert them from inside
 Obsidian with `Ctrl/Cmd + P` → `Insert template`. Then fill in the frontmatter and replace the
-placeholder names in both footers with the real files, as
-[Add a New Exercise](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/00_Documentation/how-to/AddExercise.md) describes.
+placeholder names in both footers with the real files.
 
 The placeholder links inside these two files point at names that do not exist, so
 [check_links.py](../scripts/check_links.py) skips them by path.
