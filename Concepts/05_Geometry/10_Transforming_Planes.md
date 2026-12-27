@@ -103,4 +103,4 @@ As with normal vectors, the determinant is usually ignored, because planes are t
 
 ## Code Implementation
 
-* **C++ Source Code:** [Transforming_Planes.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Transforming_Planes.cppm)
+* **C++ Source Code:** [Transforming_Planes.cppm](https://github.com/alessandrogpz/numera/blob/main/05_Geometry/Transforming_Planes.cppm)

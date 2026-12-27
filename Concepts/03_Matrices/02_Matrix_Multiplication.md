@@ -26,4 +26,4 @@ $$
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Matrix_Multiplication.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/03_Matrices/Matrix_Multiplication.cppm)
+*   **C++ Source Code:** [Matrix_Multiplication.cppm](https://github.com/alessandrogpz/numera/blob/main/03_Matrices/Matrix_Multiplication.cppm)

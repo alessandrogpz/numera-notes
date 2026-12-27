@@ -90,4 +90,4 @@ where:
 
 ## Code Implementation
 
-* **C++ Source Code:** [Triangle_Meshes.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Triangle_Meshes.cppm)
+* **C++ Source Code:** [Triangle_Meshes.cppm](https://github.com/alessandrogpz/numera/blob/main/05_Geometry/Triangle_Meshes.cppm)

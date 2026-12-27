@@ -33,4 +33,4 @@ $$
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Dot_Product.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/02_Vectors/Dot_Product.cppm)
+*   **C++ Source Code:** [Dot_Product.cppm](https://github.com/alessandrogpz/numera/blob/main/02_Vectors/Dot_Product.cppm)

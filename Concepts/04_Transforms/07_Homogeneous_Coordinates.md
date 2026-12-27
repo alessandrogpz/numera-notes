@@ -192,4 +192,4 @@ By lifting our 3D coordinates to 4D projective space and fixing the last coordin
 ## Code Implementation
 
 *   **C++ Source Code:** Homogeneous coordinates are carried by the 4D types themselves:
-    [Basics.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/02_Vectors/Basics.cppm) (`vector4`), [Basics.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/03_Matrices/Basics.cppm) (`Matrix4x4`), [Translations.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/04_Transforms/Translations.cppm)
+    [Basics.cppm](https://github.com/alessandrogpz/numera/blob/main/02_Vectors/Basics.cppm) (`vector4`), [Basics.cppm](https://github.com/alessandrogpz/numera/blob/main/03_Matrices/Basics.cppm) (`Matrix4x4`), [Translations.cppm](https://github.com/alessandrogpz/numera/blob/main/04_Transforms/Translations.cppm)

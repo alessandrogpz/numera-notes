@@ -9,7 +9,7 @@ reference is a relative markdown link.
 
 | | |
 | :--- | :--- |
-| [linear-algebra-lib](https://github.com/alessandrogpz/linear-algebra-lib) | The C++23 implementations — one module per note here |
+| [numera](https://github.com/alessandrogpz/numera) | The C++23 implementations — one module per note here |
 | [computer-graphics-notes](https://github.com/alessandrogpz/computer-graphics-notes) | The wider knowledge base, and the conventions these notes follow |
 
 ```bash

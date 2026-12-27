@@ -266,6 +266,6 @@ This ensures the final output remains in the 3D imaginary subspace.
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Quaternions.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/04_Transforms/Quaternions.cppm)
+*   **C++ Source Code:** [Quaternions.cppm](https://github.com/alessandrogpz/numera/blob/main/04_Transforms/Quaternions.cppm)
 
 

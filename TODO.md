@@ -27,7 +27,7 @@ Solution files still holding an `[Insert ...]` placeholder.
 ## Elsewhere
 
 The C++ modules that implement these notes are tracked in
-[linear-algebra-lib](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/TODO.md).
+[numera](https://github.com/alessandrogpz/numera/blob/main/TODO.md).
 
 ---
 

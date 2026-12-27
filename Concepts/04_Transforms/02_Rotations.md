@@ -293,4 +293,4 @@ $$
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Rotations.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/04_Transforms/Rotations.cppm)
+*   **C++ Source Code:** [Rotations.cppm](https://github.com/alessandrogpz/numera/blob/main/04_Transforms/Rotations.cppm)

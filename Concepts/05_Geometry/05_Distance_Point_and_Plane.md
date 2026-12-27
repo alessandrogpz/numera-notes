@@ -41,4 +41,4 @@ $$
 
 ## Code Implementation
 
-* **C++ Source Code:** [Distance_Point_and_Plane.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Distance_Point_and_Plane.cppm)
+* **C++ Source Code:** [Distance_Point_and_Plane.cppm](https://github.com/alessandrogpz/numera/blob/main/05_Geometry/Distance_Point_and_Plane.cppm)

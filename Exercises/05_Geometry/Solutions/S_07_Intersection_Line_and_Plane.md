@@ -293,7 +293,7 @@ A robust implementation would **first check $\mathbf{f} \cdot \mathbf{v}$**. If 
 Critically, the ordering matters: the denominator must be tested **before** dividing, never after, since the division would otherwise produce a division-by-zero or a meaningless infinity. These are three genuinely different outcomes — one point, no points, every point — so the function should report them as distinct states rather than returning a single number.
 
 > [!IMPORTANT]
-> In floating-point code, neither test should compare against exact zero. A line that is very nearly parallel produces a denominator close to zero and a wildly unstable $t$, so both checks belong behind an epsilon comparison such as the repository's shared `util::floatEqual` helper.
+> In floating-point code, neither test should compare against exact zero. A line that is very nearly parallel produces a denominator close to zero and a wildly unstable $t$, so both checks belong behind an epsilon comparison such as `numera::util::floatEqual`.
 
 ---
 

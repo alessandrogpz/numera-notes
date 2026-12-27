@@ -181,4 +181,4 @@ $$
 
 ## Code Implementation
 
-* **C++ Source Code:** [Lines_and_Rays.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Lines_and_Rays.cppm)
+* **C++ Source Code:** [Lines_and_Rays.cppm](https://github.com/alessandrogpz/numera/blob/main/05_Geometry/Lines_and_Rays.cppm)

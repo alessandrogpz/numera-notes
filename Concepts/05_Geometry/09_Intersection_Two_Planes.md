@@ -100,4 +100,4 @@ Any implementation must therefore test $\mathbf{v}^2$ before dividing, and in fl
 
 ## Code Implementation
 
-* **C++ Source Code:** [Intersection_Two_Planes.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Intersection_Two_Planes.cppm)
+* **C++ Source Code:** [Intersection_Two_Planes.cppm](https://github.com/alessandrogpz/numera/blob/main/05_Geometry/Intersection_Two_Planes.cppm)

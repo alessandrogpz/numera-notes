@@ -49,4 +49,4 @@ Vectors must have the same number of components to be added or subtracted.
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Basics.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/02_Vectors/Basics.cppm)
+*   **C++ Source Code:** [Basics.cppm](https://github.com/alessandrogpz/numera/blob/main/02_Vectors/Basics.cppm)

@@ -41,4 +41,4 @@ That is why it appears as the denominator when solving for the [intersection of 
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Scalar_Triple_Product.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/02_Vectors/Scalar_Triple_Product.cppm)
+*   **C++ Source Code:** [Scalar_Triple_Product.cppm](https://github.com/alessandrogpz/numera/blob/main/02_Vectors/Scalar_Triple_Product.cppm)

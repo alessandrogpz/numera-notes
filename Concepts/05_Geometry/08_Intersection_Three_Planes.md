@@ -106,4 +106,4 @@ so swapping the two operands absorbs the negation directly into the term, leavin
 
 ## Code Implementation
 
-* **C++ Source Code:** [Intersection_Three_Planes.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Intersection_Three_Planes.cppm)
+* **C++ Source Code:** [Intersection_Three_Planes.cppm](https://github.com/alessandrogpz/numera/blob/main/05_Geometry/Intersection_Three_Planes.cppm)

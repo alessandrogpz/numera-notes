@@ -98,4 +98,4 @@ $$
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Vector_Projection.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/02_Vectors/Vector_Projection.cppm)
+*   **C++ Source Code:** [Vector_Projection.cppm](https://github.com/alessandrogpz/numera/blob/main/02_Vectors/Vector_Projection.cppm)

@@ -50,4 +50,4 @@ You can transform a matrix into **row echelon form** using row operations. The d
 
 ## Code Implementation
 
-*   **C++ Source Code:** [Determinants.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/03_Matrices/Determinants.cppm)
+*   **C++ Source Code:** [Determinants.cppm](https://github.com/alessandrogpz/numera/blob/main/03_Matrices/Determinants.cppm)

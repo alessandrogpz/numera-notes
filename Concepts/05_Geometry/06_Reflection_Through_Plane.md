@@ -119,4 +119,4 @@ $$
 
 ## Code Implementation
 
-* **C++ Source Code:** [Reflection_Through_Plane.cppm](https://github.com/alessandrogpz/linear-algebra-lib/blob/main/05_Geometry/Reflection_Through_Plane.cppm)
+* **C++ Source Code:** [Reflection_Through_Plane.cppm](https://github.com/alessandrogpz/numera/blob/main/05_Geometry/Reflection_Through_Plane.cppm)
